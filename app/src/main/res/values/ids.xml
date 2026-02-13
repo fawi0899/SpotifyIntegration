@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <item name="current_context_label" type="id"/>
+    <item name="subscribe_to_player_context_button" type="id"/>
+    <item name="image_label" type="id"/>
+    <item name="image_scale_type_label" type="id"/>
+    <item name="current_track_label" type="id"/>
+    <item name="subscribe_to_player_state_button" type="id"/>
+    <item name="seek_to" type="id"/>
+    <item name="playback_speed_button" type="id"/>
+    <item name="toggle_shuffle_button" type="id"/>
+    <item name="linearLayout" type="id"/>
+    <item name="seek_back_button" type="id"/>
+    <item name="skip_prev_button" type="id"/>
+    <item name="play_pause_button" type="id"/>
+    <item name="skip_next_button" type="id"/>
+    <item name="seek_forward_button" type="id"/>
+    <item name="toggle_repeat_button" type="id"/>
+    <item name="horizontalScrollView" type="id"/>
+    <item name="connect_button" type="id"/>
+    <item name="connect_authorize_button" type="id"/>
+    <item name="disconnect_button" type="id"/>
+    <item name="connect_switch_to_local" type="id"/>
+    <item name="play_track_button" type="id"/>
+    <item name="play_album_button" type="id"/>
+    <item name="play_artist_button" type="id"/>
+    <item name="play_playlist_button" type="id"/>
+    <item name="get_fitness_recommended_items_button" type="id"/>
+    <item name="subscribe_to_capabilities" type="id"/>
+    <item name="get_collection_state" type="id"/>
+    <item name="remove_uri" type="id"/>
+    <item name="save_uri" type="id"/>
+
+</resources>

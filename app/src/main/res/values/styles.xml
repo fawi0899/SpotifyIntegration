@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="LauncherTheme" parent="Theme.SpotifyIntegration">
+        <item name="android:windowBackground">@drawable/bg_launcher</item>
+    </style>
+
+</resources>

@@ -1,9 +1,15 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+
+    <!-- Base application theme -->
     <style name="Base.Theme.SpotifyIntegration" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <!-- Customize your light/dark colors -->
+        <item name="colorPrimary">@color/cat_medium_green</item>
+        <item name="colorOnPrimary">@color/cat_white</item>
+        <item name="colorSecondary">@color/cat_light_green</item>
+        <item name="android:windowBackground">@drawable/window_background</item>
     </style>
 
-    <style name="Theme.SpotifyIntegration" parent="Base.Theme.SpotifyIntegration" />
+    <style name="Theme.SpotifyIntegration" parent="Base.Theme.SpotifyIntegration"/>
+
+
 </resources>

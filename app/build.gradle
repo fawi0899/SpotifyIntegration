@@ -47,7 +47,11 @@ dependencies {
     implementation libs.constraintlayout
     implementation libs.navigation.fragment
     implementation libs.navigation.ui
+    implementation libs.gson
+    implementation libs.okhttp
+    implementation 'androidx.constraintlayout:constraintlayout:2.0.4'   //implementation 'com.spotify.android:auth:2.0.1'
     implementation fileTree(dir: 'C:\\Users\\fabia\\AndroidStudioProjects\\SpotifyIntegration\\libs', include: ['*.aar', '*.jar'], exclude: [])
+    implementation libs.activity
     testImplementation libs.junit
     androidTestImplementation libs.ext.junit
     androidTestImplementation libs.espresso.core
